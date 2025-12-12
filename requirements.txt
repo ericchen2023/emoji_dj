@@ -1,0 +1,16 @@
+gradio>=4.40.0
+opencv-python>=4.9.0.80
+fer>=25
+plotly>=5.20.0
+matplotlib>=3.8.0
+numpy>=1.26.4
+mtcnn
+deepface>=0.0.89
+tf-keras>=2.20.0
+huggingface_hub>=0.25.0
+Pillow>=10.2.0
+groq>=0.5.0
+python-dotenv>=1.0.1
+torch>=2.2.0
+transformers>=4.43.0
+google-generativeai>=0.7.2
