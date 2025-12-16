@@ -76,8 +76,12 @@ python main.py --share   # 取得 72 小時有效的公開連結
 
 ```
 emoji_dj/
-├─ main.py         # Gradio Blocks 主程式
-├─ playlist.py     # 情緒對應播放清單與顏色
+├─ main.py             # Gradio Blocks 主程式（整合入口）
+├─ settings.py         # 全域設定與常數
+├─ playlist_utils.py   # 播放清單管理邏輯
+├─ emotion_pipeline.py # 情緒偵測與影像處理
+├─ music_lab.py        # AI 音樂生成實驗室邏輯
+├─ playlist.py         # 情緒對應播放清單資料（自動生成）
 ├─ requirements.txt
 └─ README.md
 ```
